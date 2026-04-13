@@ -49,4 +49,19 @@ Our App does not address anyone under the age of 13. We do not knowingly collect
 We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date at the top.
 7. Contact Us
 If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
+subtrackassistance@gmail.com
+Account Deletion
+To request deletion of your account and associated data:
+
+Send a request to: 
+subtrackassistance@gmail.com
+
+Deleted data:
+- Account information (email, user ID, subscriptions, phone model, country)
+- Data saved in the app
+
+Timeframe:
+Data is deleted within 30 days of the request.
+
+Contacts:
 Email: subtrackassistance@gmail.com Website: https://subtrackpro-b6582.firebaseapp.com
